@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  --color-fmm-blue: #003354;
+  --color-fmm-green: #93c63d;
+  --color-fmm-blue-dark: #002238;
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl shadow-slate-200/50;
+}
+
+.input-read-only {
+  @apply bg-slate-100 border-transparent text-slate-500 cursor-not-allowed;
+}
+
+.btn-primary {
+  @apply bg-fmm-blue hover:bg-fmm-blue-dark text-white px-6 py-3 rounded-full font-medium transition-all active:scale-95 shadow-md hover:shadow-lg flex items-center justify-center gap-2;
+}
+
+.stepper-active {
+  @apply bg-fmm-blue text-white shadow-lg scale-110;
+}
+
+.stepper-inactive {
+  @apply bg-slate-200 text-slate-500;
+}
